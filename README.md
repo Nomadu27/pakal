@@ -23,6 +23,6 @@ For licensing, partnership inquiries, or early access:
 
 ## License
 
-PAK'AL is proprietary software. All rights reserved.
+PAK'AL is proprietary software. Copyright (c) 2026 Steddy Nova SRL. All rights reserved.
 
 Unauthorized copying, modification, distribution, or use of this software is strictly prohibited.
